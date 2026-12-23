@@ -1,0 +1,22 @@
+
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - .dart_tool/**
+    - .idea/**
+    - active_roots/**
+    - hosted/**
+    - hosted-hashes/**
+    - _temp/**
+    - build/**
+    - android/**
+    - ios/**
+    - web/**
+    - windows/**
+    - macos/**
+    - linux/**
+
+linter:
+  rules:
+    avoid_print: false

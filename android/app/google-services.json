@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "145038617324",
+    "project_id": "reloop-pbl-polines",
+    "storage_bucket": "reloop-pbl-polines.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:145038617324:android:3c09411834ad8752c853c9",
+        "android_client_info": {
+          "package_name": "com.example.reloop_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnMOSbVhWWuaTTUWw91mzyaH2KXgN7W3Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

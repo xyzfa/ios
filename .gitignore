@@ -1,0 +1,55 @@
+# Flutter / Dart Cache & Build
+**/build/
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+**/hosted/
+**/hosted-hashes/
+**/global_packages/
+**/daemon/
+**/.tmp/
+**/.metadata
+**/_temp/
+**/caches/
+**/active_roots/
+**/kotlin-profile/
+
+# Android / Gradle Cache
+**/.gradle/
+**/local.properties
+**/captures
+*.apk
+*.aab
+
+# Node / Web / Laravel
+**/node_modules/
+**/vendor/
+Backend/.env
+Backend/storage/*.key
+
+#flutter-plugin-dependensies
+/reloop_flutter/.flutter-plugins-dependencies
+# Flutter / Dart Cache & Build
+**/build/
+**/.dart_tool/
+**/.pub-cache/
+**/.pub/
+**/hosted/
+**/hosted-hashes/
+**/global_packages/
+**/daemon/
+**/.tmp/
+**/.metadata
+
+# Android / Gradle Cache
+**/.gradle/
+**/local.properties
+**/captures
+**.apk
+**.aab
+
+# Laravel / Backend
+Backend/.env
+Backend/storage/*.key
+Backend/vendor/
+/storage/app/private/firebase-service-account.json
